@@ -8,6 +8,8 @@ Webアプリの画面下部に出てくる情報です。
 
 <img width="367" alt="image" src="https://github.com/unyacat/westjr/assets/14951631/9f1155ba-1cae-4b63-89b1-9f6fd3363e78">
 
+`cause` や `status` に含まれる情報は [異常時レスポンス(遅延・運休)](https://github.com/unyacat/westjr/wiki/%E7%95%B0%E5%B8%B8%E6%99%82%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9(%E9%81%85%E5%BB%B6%E3%83%BB%E9%81%8B%E4%BC%91)) を参照してください。
+
 
 ## 使い方
 ### 引数
