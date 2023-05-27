@@ -10,6 +10,17 @@
 * [必須] `area`: str = エリア名
 ### 戻り値
 * `AreaMaintenance`
+  - status: int = 情報なし(0) か 情報あり(1)
+  - notification: Notification
+     - groupId: int = 告知情報ごとのID?更新されるとIDが変わる?
+     - text: str = 告知情報
+     - duration: str = (不明)
+  - maintenance: Maintenance
+     - title: str
+     - text: str
+     - duration: str
+     - linkTitle: str
+     - linkUrl: str
 
 ## 例
 ```
