@@ -16,7 +16,7 @@
 
 
 
-## Example
+## 例
 ```
 train = jr.get_trains(line="kobesanyo").trains
 tr = train[0]
