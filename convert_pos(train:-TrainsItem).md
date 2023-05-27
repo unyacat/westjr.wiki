@@ -8,7 +8,8 @@
 
 ## 使い方
 ### 引数
-* `train`: TrainsItem(走行位置の情報そのままです)
+* [必須] `train`: TrainsItem = 走行位置
+* [必須] `line`: str = 路線(LINES)
 ### 戻り値
 * `prev_st`: str = 前駅名
 * `next_st`: str | None = 次駅名
