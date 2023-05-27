@@ -2,7 +2,7 @@
 駅の情報を取得します。
 
 ## 内容
-https://www.train-guide.westjr.co.jp/api/v3/kobesanyo_st.json
+(神戸線の場合) https://www.train-guide.westjr.co.jp/api/v3/kobesanyo_st.json
 
 
 ## 使い方
