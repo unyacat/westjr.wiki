@@ -1,4 +1,4 @@
-# get_stations(line) -> st: Stations
+# get_stations(line) -> Stations
 駅の情報を取得します。
 
 ## 内容
@@ -9,7 +9,7 @@
 ### 引数
 * [必須] `line`: str = 路線(LINES)
 ### 戻り値
-* st: Stations
+* Stations
 
 
 
