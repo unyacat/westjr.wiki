@@ -8,10 +8,10 @@
 
 ## Example
 ```
-train = jr.get_trains(line="kobesanyo")["trains"]
+train = jr.get_trains(line="kobesanyo").trains
 tr = train[0]
-prev, next = jr.convert_pos(train=tr)
+prev, next = jr.convert_pos(train=tr, line="kobesanyo")
 print(prev)
-# 塚本
+# 例: 新大阪
 ```
 
