@@ -1,30 +1,35 @@
-# get_trains()
+# get_trains()(line: str) -> TrainPos
+路線名を引数に列車走行位置の列車情報を返します。
 
-## Example
-`westjr.WestJR(line="kobesanyo", area="kinki").get_trains()`  
--> [https://www.train-guide.westjr.co.jp/api/v3/kobesanyo.json](https://www.train-guide.westjr.co.jp/api/v3/kobesanyo.json)  
-line に入れることができる値は const.lines にあります．
+## 内容
+`TrainPos`は`update`と`TrainsItem[]`から成ります。
+* `update`
+更新された時間です。
+* `TrainsItem`
+  - `no`: str = 列車番号
+  - `pos`: str = 走行区間．_以後が####の場合停車をしめす．jr.convert_pos()で駅名に置換可能．
+  - `direction`: int = 上り(0)か下り(1)か
+  - `nickname`: str = 特急名等列車の別名 ex.スーパーはくと１０号
+  - `type`: str = 列車種別
+  - `displayType`: str = 列車種別
+  - `dest`: Dest
+    - `text`: str = 行き先
+    - `code`: str = 行き先
+    - `line`: str = 路線名
+  - `via`: str = 経由． ex.琵琶湖線
+  - `delayMinutes`: int = 遅延時分
+  - `typeChange`: str = 区間によって列車種別が変わる場合の表記 ．ex.西明石－高槻間快速
+  - `numberOfCars`: int = 車両数
 
-## 取れる値
-### update
-情報更新日時．取得日時ではない．
-### trains[]
+## 使い方
+### 引数
+* [必須] `line`: str = 路線名
+### 戻り値
+* TrainPos
+
+## 例
 ```
-    {
-      "no": "1186C",         # 列車番号
-      "pos": "0414_0415",    # 走行区間．_以後が####の場合停車をしめす．jr.convert_pos()で駅名に置換可能．
-      "direction": 0,        # 上り(0)か下り(1)か
-      "nickname": "",        # 特急名等列車の別名 ex.スーパーはくと１０号
-      "type": "10",          # 列車種別に対応．
-      "displayType": "普通",  # 列車種別
-      "dest": {
-        "text": "高槻",       # 行き先
-        "code": "0408",      # 行き先
-        "line": "hokuriku"
-      },
-      "via": "",             # 経由． ex.琵琶湖線
-      "delayMinutes": 0,     # 遅延時分
-      "typeChange": "",      # 区間によって列車種別が変わる場合．ex.西明石－高槻間快速
-      "numberOfCars": 7      # 車両数
-    },
+jr = westjr.WestJR()
+trains = jr.get_trains(line="kobesanyo")
 ```
+
